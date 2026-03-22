@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Brain – Support</title>
+    <style>
+        :root {
+            --primary: #6C5CE7;
+            --primary-light: #A29BFE;
+            --bg: #0F0F1A;
+            --card: #1A1A2E;
+            --text: #F0F0F5;
+            --text-secondary: #8888AA;
+            --accent: #00D2FF;
+            --border: #2A2A40;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            padding: 48px 0 32px;
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .app-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 16px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 16px;
+        }
+
+        /* Sections */
+        section {
+            padding: 40px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        section h2 {
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            color: var(--primary-light);
+        }
+
+        section p {
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+        }
+
+        /* FAQ */
+        .faq-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 12px;
+        }
+
+        .faq-item h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text);
+        }
+
+        .faq-item p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 0;
+        }
+
+        /* Contact */
+        .contact-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 24px;
+            text-align: center;
+        }
+
+        .contact-card a {
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .contact-card a:hover {
+            text-decoration: underline;
+        }
+
+        .contact-card p {
+            margin-top: 8px;
+            font-size: 14px;
+        }
+
+        /* Features list */
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .feature {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px;
+        }
+
+        .feature .emoji {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+
+        .feature h3 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            color: var(--text-secondary);
+            margin-bottom: 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 32px 0;
+            color: var(--text-secondary);
+            font-size: 13px;
+        }
+
+        footer a {
+            color: var(--text-secondary);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: var(--text);
+        }
+
+        @media (max-width: 480px) {
+            .features {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">🧠</div>
+            <h1>Daily Brain</h1>
+            <p>Expand Your Vocabulary, One Word at a Time</p>
+        </header>
+
+        <!-- About -->
+        <section>
+            <h2>About the App</h2>
+            <p>
+                Daily Brain helps you build a stronger English vocabulary with just a few minutes a day. 
+                Every day you receive 5 new words with clear explanations, examples, and interactive quizzes 
+                to make learning stick.
+            </p>
+            <div class="features">
+                <div class="feature">
+                    <div class="emoji">📚</div>
+                    <h3>Daily Words</h3>
+                    <p>5 new words every day with definitions, examples, and difficulty levels.</p>
+                </div>
+                <div class="feature">
+                    <div class="emoji">🧩</div>
+                    <h3>Interactive Quizzes</h3>
+                    <p>Multiple choice, fill-in-the-blank, and context-based questions.</p>
+                </div>
+                <div class="feature">
+                    <div class="emoji">📊</div>
+                    <h3>Track Progress</h3>
+                    <p>See your streak, mastery levels, and weekly activity at a glance.</p>
+                </div>
+                <div class="feature">
+                    <div class="emoji">🔍</div>
+                    <h3>Explore</h3>
+                    <p>Search any word and browse curated word collections.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section>
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <h3>How many words do I get per day?</h3>
+                <p>You receive 5 new words every day, carefully selected based on your chosen difficulty level and topics of interest.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is Daily Brain free?</h3>
+                <p>Yes! Daily Brain is completely free to use with all features included.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How does the quiz work?</h3>
+                <p>After learning your daily words, you can take a quiz that tests your knowledge through multiple choice, fill-in-the-blank, and context-based questions. You can also use hints if you get stuck.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What happens to my progress if I miss a day?</h3>
+                <p>Your learned words and progress are saved. While your daily streak may reset, all your mastered vocabulary stays intact.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Can I review words I've already learned?</h3>
+                <p>Yes! The Review feature lets you practice with flashcards. You can review words you're still learning or revisit words you've already mastered.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I change my difficulty or topics?</h3>
+                <p>Go to the Profile tab and scroll to Settings. There you can adjust your difficulty level and select the topics that interest you.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Is my data stored in the cloud?</h3>
+                <p>All your data is stored locally on your device. We do not collect, store, or share any personal information.</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section>
+            <h2>Contact &amp; Support</h2>
+            <p>Have a question, found a bug, or want to suggest a feature? We'd love to hear from you.</p>
+            <div class="contact-card">
+                <a href="mailto:dailybrain.app@gmail.com">dailybrain.app@gmail.com</a>
+                <p>We usually respond within 48 hours.</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Daily Brain. All rights reserved.</p>
+        <p style="margin-top: 8px;">
+            <a href="privacy.html">Privacy Policy</a>
+        </p>
+    </footer>
+</body>
+</html>
